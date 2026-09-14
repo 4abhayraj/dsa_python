@@ -12,7 +12,7 @@ def find_first_repeating(arr):
             if hash_table[num] > 1:
                 return num
         return None
-sample_array = [1,3,7,9,11,3,5]
+sample_array =np.array([1,3,7,9,11,3,5])
 result = find_first_repeating(sample_array)
 
 print(f"Array: {sample_array}")
