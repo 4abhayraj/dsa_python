@@ -22,4 +22,4 @@ for k in range(0,len(a)):
 new_arr=dup+new_arr
 new_arr=sorted(new_arr)
 print(f"duplicate ellements are : {dup}")
-print(f"new array with removed duplicates are is: {new_arr}")
+print(f"new array with removed duplicates: {new_arr}")
